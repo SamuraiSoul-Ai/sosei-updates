@@ -1,2 +1,0 @@
-# sosei-updates
-UPDATES
